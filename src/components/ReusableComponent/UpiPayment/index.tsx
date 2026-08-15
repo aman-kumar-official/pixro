@@ -1,0 +1,1 @@
+export { default as UpiPaymentDialog } from './UpiPaymentDialog'
